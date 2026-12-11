@@ -1,0 +1,7 @@
+# Keep workshop experiments local.
+/playground/
+
+# Local credentials and environment overrides.
+.env
+.env.*
+!.env.example
