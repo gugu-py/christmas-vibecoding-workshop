@@ -1,12 +1,12 @@
+
 # Christmas Vibe Coding — Resource Collection
+
+I am building a digital christmas gift to my friends to showcase my vibe. You will use html+javascript only. \[include your own ideas here\]
 
 ## 1. Agent Platform
 
 - [OpenCode Desktop](https://opencode.ai/desktop) — Desktop coding agent with a conversational interface, workspace management, file editing and an integrated browser.
 - [DeepSeek Platform](https://platform.deepseek.com/) — Official API account, credentials, billing and usage dashboard.
-- [DeepSeek Models & Pricing](https://api-docs.deepseek.com/quick_start/pricing/) — Model capabilities, context limits and API pricing, including DeepSeek Flash (`deepseek-flash`).
-- [DeepSeek Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode/) — Official reference for reasoning modes and effort levels, including High.
-- [OpenCode Documentation](https://opencode.ai/docs/) — Reference for agents, models, providers, tools and extensions.
 
 ## 2. Agent Skills
 
@@ -17,6 +17,8 @@
 
 ### External skills and collections
 
+> pick and tell the agent to install which, it will do the job for you.
+
 - [Frontend Design — Anthropic](https://github.com/anthropics/skills/tree/main/skills/frontend-design) — A design skill covering distinctive visual identity, typography, composition, color and intentional motion.
 - [Algorithmic Art — Anthropic](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) — A generative art skill covering mathematical patterns, seeded randomness, particle systems and flow fields. Its original implementation uses p5.js and an accompanying viewer template.
 - [Anthropic Agent Skills](https://github.com/anthropics/skills) — Public collection of agent skills, including design, visual art and creative artifact development.
@@ -24,6 +26,8 @@
 - [OpenCode Skills](https://opencode.ai/docs/skills) — OpenCode's reference for skill discovery, metadata, loading and permissions.
 
 ## 3. Visual Styles & Design References
+
+> screenshot something you like then paste it to the agent as a reference
 
 ### ASCII, terminal and retro computing
 
@@ -49,19 +53,6 @@
 - [CodePen](https://codepen.io/) — Interactive frontend experiments, CSS illustrations and browser-based visual effects.
 - [CodePen — Christmas Trees](https://codepen.io/search/pens?q=christmas%20tree) — Community Christmas tree illustrations, animations and festive web experiments.
 
-## 4. Creative Coding & Generative Art
-
-- [The Nature of Code](https://natureofcode.com/) — Daniel Shiffman's illustrated reference on randomness, vectors, forces, oscillation, particles, cellular automata and fractals.
-- [The Nature of Code — Particle Systems](https://natureofcode.com/particles/) — Particle lifecycles, emitters, forces and collective motion.
-- [The Nature of Code — Fractals](https://natureofcode.com/fractals/) — Recursive geometry, branching structures and self-similar patterns.
-- [The Book of Shaders](https://thebookofshaders.com/) — Interactive reference on mathematical shapes, gradients, noise, procedural textures and shader-based graphics.
-- [p5.js Examples](https://p5js.org/examples/) — Browser-based examples of drawing, animation, interaction, geometry and generative art using the p5.js library.
-- [The Coding Train](https://thecodingtrain.com/) — Creative coding videos and experiments covering simulations, games, procedural art and interactive graphics.
-- [MDN — Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) — Native browser graphics for shapes, text, particles and animated 2D scenes.
-- [MDN — SVG](https://developer.mozilla.org/en-US/docs/Web/SVG) — Scalable vector graphics, geometric illustrations, paths, gradients and filters.
-- [MDN — WebGL API](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) — Hardware-accelerated graphics for browser-based 2D and 3D rendering.
-- [MDN — Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) — Native animation timing, playback, keyframes and transitions.
-
 ## 5. Interactive Technologies
 
 ### Hand gestures, facial expressions and body movement
@@ -71,21 +62,10 @@
 - [MediaPipe — Hand Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker) — Tracking of 21 hand landmarks, finger positions and hand orientation. Includes an interactive demo.
 - [MediaPipe — Face Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker) — Facial landmark and expression tracking, including facial movements and blendshape scores. Includes an interactive demo.
 - [MediaPipe — Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker) — Real-time body pose and joint-position tracking. Includes an interactive demo.
-- [MDN — MediaDevices.getUserMedia](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia) — Browser camera and microphone input, media streams and permission requirements.
 
 ### Sound, music and voice
 
-- [MDN — Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) — Browser-based sound synthesis, audio processing, effects and playback.
-- [MDN — AnalyserNode](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode) — Real-time audio amplitude and frequency analysis for sound-reactive graphics.
-- [MDN — Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) — Speech recognition and synthesized speech, with browser-dependent availability.
 - [Tone.js](https://tonejs.github.io/) — JavaScript music library featuring synthesizers, effects, rhythms and musical sequencing.
-
-### Mouse, touch, keyboard and device motion
-
-- [MDN — Pointer Events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Unified mouse, pen and touchscreen input, including position, pressure and movement.
-- [MDN — KeyboardEvent](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent) — Keyboard input and key-based interactions.
-- [MDN — Device Orientation Events](https://developer.mozilla.org/en-US/docs/Web/API/Device_orientation_events) — Device rotation, tilt and motion sensing on supported hardware.
-- [MDN — Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) — Browser access to game controllers, buttons and analog axes.
 
 ## 6. Interactive Art & Experience Showcase
 
@@ -96,3 +76,4 @@
 - [Chrome Experiments](https://experiments.withgoogle.com/collection/chrome) — A showcase of experimental browser experiences, interactive installations, visual simulations and creative interfaces.
 - [Neal.fun](https://neal.fun/) — Playful interactive web experiences exploring storytelling, curiosity, games and unexpected interactions.
 - [100,000 Stars](https://stars.chromeexperiments.com/) — An immersive astronomical visualization with an interactive three-dimensional star field.
+
