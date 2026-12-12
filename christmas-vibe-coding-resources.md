@@ -21,6 +21,9 @@ I am building a digital christmas gift to my friends to showcase my vibe. You wi
 
 - [Frontend Design — Anthropic](https://github.com/anthropics/skills/tree/main/skills/frontend-design) — A design skill covering distinctive visual identity, typography, composition, color and intentional motion.
 - [Algorithmic Art — Anthropic](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) — A generative art skill covering mathematical patterns, seeded randomness, particle systems and flow fields. Its original implementation uses p5.js and an accompanying viewer template.
+- [Inkworks Skill](https://github.com/Moh4696/inkworks-skill) — A skill for building interactive 3D “how it works” pages that look like engineering drawings: ink-outlined parts, drafting balloons and step-by-step mechanical animation in three.js.
+- [Awesome Agent Skills — Creative & Media](https://github.com/heilcheng/awesome-agent-skills#creative-and-media) — Curated index of creative and media skills, covering image generation, design, audio and video workflows.
+- [Awesome Agent Skills — VoltAgent](https://github.com/VoltAgent/awesome-agent-skills#skills-by-notion) — Large community collection of agent skills, including a section of skills built by Notion.
 - [Anthropic Agent Skills](https://github.com/anthropics/skills) — Public collection of agent skills, including design, visual art and creative artifact development.
 - [Agent Skills](https://agentskills.io/) — Open specification and ecosystem for reusable agent knowledge and capabilities.
 - [OpenCode Skills](https://opencode.ai/docs/skills) — OpenCode's reference for skill discovery, metadata, loading and permissions.
