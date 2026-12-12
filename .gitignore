@@ -1,7 +1,14 @@
 # Keep workshop experiments local.
 /playground/
+/play2/
+/play3/
+/play4/
 
 # Local credentials and environment overrides.
 .env
 .env.*
 !.env.example
+
+# Wrangler local state.
+.wrangler/
+node_modules/
